@@ -49,7 +49,7 @@ def main():
                 if shot.collides_with(aster):
                     log_event("asteroid_shot")
                     shot.kill()
-                    aster.kill()
+                    aster.split()
         
         screen.fill("black")
         
